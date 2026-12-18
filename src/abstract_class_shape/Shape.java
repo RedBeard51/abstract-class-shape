@@ -1,10 +1,13 @@
 package abstract_class_shape;
 
-public class Shape {
+import java.awt.Point;
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+public abstract class Shape {
 
-	}
+	protected Point position;
+
+	abstract double surfaceArea();
+
+	abstract double volume();
 
 }
