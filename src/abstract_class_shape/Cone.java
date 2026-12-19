@@ -25,4 +25,3 @@ public class Cone extends Shape {
 		return String.format("CONE%nSurface Area: %.2f%nVolume: %.2f", surface_area(), volume());
 	}
 }
-

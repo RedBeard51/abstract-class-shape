@@ -6,11 +6,11 @@ public class ShapeArray {
 		Sphere sphere = new Sphere(5);
 		Cylinder cylinder = new Cylinder(5, 8);
 		Cone cone = new Cone(5, 8);
-		System.out.println(sphere);
-		System.out.println();
-		System.out.println(cylinder);
-		System.out.println();
-		System.out.println(cone);
-		System.out.println();
+		Shape[] shapeArray = {sphere, cylinder, cone};
+		
+		for (Shape shape : shapeArray) {
+			System.out.println(shape);
+			System.out.println();
+		}
 	}
 }
